@@ -137,3 +137,4 @@ UPDATE books SET published_year = published_year + 1 WHERE published_year = 1869
 2.  Connect: `psql -U postgres -d LibraryDB`.
 3.  Run a file: `\i /path/to/library_setup.sql` or paste commands
     directly.
+
